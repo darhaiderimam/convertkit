@@ -48,7 +48,7 @@ export default function RootLayout({
             </Link>
             <nav className="nav-links">
               <a href="/api/health">Health</a>
-              <a href="https://github.com/darhaiderimam">GitHub</a>
+              <a href="https://github.com/darhaiderimam/convertkit">GitHub</a>
             </nav>
           </header>
           <main>{children}</main>

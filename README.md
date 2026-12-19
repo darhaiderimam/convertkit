@@ -1,11 +1,18 @@
 # ConvertKit
 
-![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-ready-2496ed?logo=docker&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?logo=vercel&logoColor=white)](https://convertkit-beta.vercel.app/)
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Docker](https://img.shields.io/badge/Docker-ready-2496ed?logo=docker&logoColor=white)](Dockerfile)
+[![License](https://img.shields.io/badge/license-MIT-green)](README.md)
 
 Browser **file toolbox** — convert, resize, compress images and build image→PDF locally. No upload server required.
+
+## Live demo
+
+**https://convertkit-beta.vercel.app/**
+
+![ConvertKit screenshot](docs/screenshot.png)
 
 ## Tools
 
@@ -17,10 +24,6 @@ Browser **file toolbox** — convert, resize, compress images and build image→
 
 **Text & code** — Base64, Markdown ↔ HTML, Text cases, URL encode, JSON tools  
 
-
-
-
-
 ## Quick start
 
 ```bash
@@ -31,6 +34,10 @@ npm run dev
 ```
 
 Open **http://localhost:8099**
+
+## Deploy on Vercel
+
+Import this GitHub repo in Vercel. Framework: **Next.js**. Build: `npm run build`.
 
 ## License
 
