@@ -1,0 +1,7 @@
+services:
+  convertkit:
+    build: .
+    ports:
+      - "8099:8099"
+    environment:
+      - PORT=8099
